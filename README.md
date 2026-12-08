@@ -1,96 +1,120 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:00ffa3,100:00c6ff&height=220&section=header&text=JoseLucas.Dev&fontSize=60&fontColor=ffffff&stroke=00ffa3&strokeWidth=2&animation=twinkling&desc=%3E_%20Full%20Stack%20Developer&descSize=20&descAlignY=72&fontAlignY=42" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00c6ff&height=210&section=header&text=Jos%C3%A9%20Lucas&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full%20Stack%20Developer&descSize=20&descAlignY=60" width="100%"/>
 
-<!-- Animação de terminal compilando o portfólio -->
-<a href="https://github.com/LucasBlackS2">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2200&pause=600&color=00FFA3&background=0D111700&center=false&vCenter=false&multiline=true&repeat=true&width=620&height=150&lines=%24+git+clone+github.com%2FLucasBlackS2;%3E+Compilando+JoseLucas.Dev...+%5B%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%5D+100%25;%3E+Carregando+m%C3%B3dulos%3A+Java+%7C+Spring+%7C+React+%7C+TypeScript;%E2%9C%94+Build+conclu%C3%ADdo%3A+Full+Stack+Developer+%F0%9F%9A%80;%24+_" alt="Terminal animado"/>
-</a>
+<!-- Animação de programação: terminal compilando o portfólio -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2000&pause=700&color=00E0B8&center=true&vCenter=false&multiline=true&repeat=true&width=560&height=130&lines=%24+npm+run+build+--portfolio;%E2%96%B8+compilando+Java+%E2%80%A2+Spring+Boot+%E2%80%A2+React...;%E2%96%B8+conectando+PostgreSQL...+ok;%E2%9C%93+deploy+conclu%C3%ADdo+%E2%80%94+bem-vindo+ao+meu+GitHub!" alt="Animação de terminal"/>
 
-<br/>
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+</p>
 
-<a href="https://github.com/LucasBlackS2"><img src="https://img.shields.io/badge/GitHub-LucasBlackS2-0d1117?style=for-the-badge&logo=github&logoColor=00ffa3&labelColor=0d1117"/></a>
-<a href="https://github.com/LucasBlackS2?tab=repositories"><img src="https://img.shields.io/badge/Repositórios-Explorar-00c6ff?style=for-the-badge&logo=git&logoColor=white&labelColor=0d1117"/></a>
-<img src="https://img.shields.io/badge/Caruaru-PE%20🇧🇷-00ffa3?style=for-the-badge&labelColor=0d1117"/>
+<a href="https://github.com/LucasBlackS2?tab=repositories"><img src="https://img.shields.io/badge/Ver_repositórios-0d1117?style=for-the-badge&logo=github&logoColor=white"/></a>
 <img src="https://komarev.com/ghpvc/?username=LucasBlackS2&style=for-the-badge&color=00c6ff&label=VISITAS"/>
 
 </div>
 
----
+<br/>
 
-## `> whoami`
+## 👋 Sobre mim
 
-```bash
-lucas@dev:~$ cat perfil.json
-```
+Sou **José Lucas**, desenvolvedor full stack em formação, de **Caruaru – PE**. Curso **Análise e Desenvolvimento de Sistemas na UNINASSAU** e gosto de transformar ideias em aplicações completas — da API ao app no celular.
 
-```json
-{
-  "nome": "José Lucas",
-  "cargo": "Full Stack Developer",
-  "formacao": "Análise e Desenvolvimento de Sistemas — UNINASSAU",
-  "local": "Caruaru, PE 🇧🇷",
-  "backend": ["Java", "Spring Boot", "REST APIs", "Microsserviços"],
-  "frontend": ["React", "React Native", "Expo", "TypeScript", "Next.js"],
-  "dados": ["PostgreSQL", "MySQL"],
-  "explorando": ["Inteligência Artificial", "Agentes com IA", "Cloud", "3D na Web"],
-  "status": "🟢 sempre compilando algo novo"
-}
-```
-
----
-
-## `> stack --list`
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,spring,maven,python&theme=dark" /><br/>
-<sub><code>BACKEND</code></sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind&theme=dark" /><br/>
-<sub><code>FRONTEND &amp; MOBILE</code></sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" />
-&nbsp;&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,idea&theme=dark" /><br/>
-<sub><code>DADOS</code> &nbsp;•&nbsp; <code>FERRAMENTAS</code></sub>
-
-</div>
-
----
-
-## `> ls ./projetos`
-
-| | Projeto | O que é | Stack |
-|:---:|---|---|---|
-| 🌐 | [**orbe-ia-3d**](https://github.com/LucasBlackS2/orbe-ia-3d) | Assistente de IA em 3D com avatar interativo | `JavaScript` `3D` `IA` |
-| 🤖 | [**CURSO-MINI-AGENTE**](https://github.com/LucasBlackS2/CURSO-MINI-AGENTE) | Mini-agente com Inteligência Artificial | `Python` `OpenAI` |
-| ⏱️ | [**CheckPoint**](https://github.com/LucasBlackS2/CheckPoint_Front) | App de controle de ponto de estágio | `Java` `Expo` |
-| 🧠 | [**Sitara**](https://github.com/LucasBlackS2/Sitara) | Tecnologia, interação e inteligência artificial | `TypeScript` `React` |
-| 🚚 | [**App de Logística**](https://github.com/LucasBlackS2/Appdelogistica) | Gerenciamento de processos logísticos | `TypeScript` `React` |
-| 🎌 | [**Animes Brasil**](https://github.com/LucasBlackS2/animes-brasil-nextjs) | Plataforma web sobre animes | `Next.js` |
-
----
-
-## `> git log --stats`
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=LucasBlackS2&theme=radical&hide_border=true&background=0D1117&ring=00FFA3&fire=00C6FF&currStreakLabel=00FFA3&sideLabels=00C6FF&dates=8B949E&locale=pt_BR" alt="GitHub Streak"/>
+- 🔧 Construo **APIs REST** com Java e Spring Boot, e interfaces com React e React Native
+- 🤖 Hoje estou explorando **Inteligência Artificial**, agentes com IA e 3D na web
+- 🧱 Interesse em **arquitetura de software** e microsserviços
+- 🚀 Sempre com algum projeto novo em andamento
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=LucasBlackS2&bg_color=0d1117&color=00c6ff&line=00ffa3&point=ffffff&area=true&area_color=00ffa3&hide_border=true&custom_title=Atividade%20de%20commits" width="100%" alt="Gráfico de atividade"/>
+## 🛠️ Tecnologias
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,spring,maven,python,react,nextjs,ts,js,html,css,tailwind,postgres,mysql,docker,git,github,postman,vscode,idea&perline=10&theme=dark" alt="Tecnologias"/>
 
 </div>
 
----
+<br/>
 
-## `> ./pacman --eat-commits`
+## 📂 Projetos em destaque
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 [Orbe IA 3D](https://github.com/LucasBlackS2/orbe-ia-3d)
+Assistente de inteligência artificial em 3D, com avatar interativo na web.
+
+<img src="https://img.shields.io/badge/IA-8A2BE2?style=flat-square"/> <img src="https://img.shields.io/badge/3D-00C6FF?style=flat-square"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 [Mini Agente com IA](https://github.com/LucasBlackS2/CURSO-MINI-AGENTE)
+Agente de inteligência artificial construído do zero com Python e OpenAI.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⏱️ [CheckPoint](https://github.com/LucasBlackS2/CheckPoint_Front)
+App para registro de ponto de estagiários, com back-end em Java.
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 [Sitara](https://github.com/LucasBlackS2/Sitara)
+Projeto de tecnologia e interação com inteligência artificial.
+
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🚚 [App de Logística](https://github.com/LucasBlackS2/Appdelogistica)
+Sistema para gerenciar e acompanhar processos logísticos.
+
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 🎌 [Animes Brasil](https://github.com/LucasBlackS2/animes-brasil-nextjs)
+Plataforma web sobre animes feita com Next.js.
+
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 📊 Atividade no GitHub
+
+<div align="center">
+
+<img src="profile-3d-contrib/profile-night-view.svg" width="100%" alt="Gráfico 3D de contribuições"/>
+
+<img src="https://streak-stats.demolab.com?user=LucasBlackS2&hide_border=true&background=0D1117&ring=00E0B8&fire=00C6FF&currStreakNum=FFFFFF&currStreakLabel=00E0B8&sideNums=FFFFFF&sideLabels=00C6FF&dates=8B949E&stroke=30363D&locale=pt_BR" alt="Sequência de commits"/>
+
+</div>
+
+<br/>
+
+## 👾 Pac-Man comendo meus commits
 
 <div align="center">
 
@@ -98,33 +122,12 @@ lucas@dev:~$ cat perfil.json
 
 </div>
 
----
+<br/>
 
-## `> loading skills...`
+<div align="center">
 
-```text
-Java / Spring Boot       [████████████████░░░░]  80%
-React / React Native     [███████████████░░░░░]  75%
-APIs REST                [███████████████░░░░░]  75%
-TypeScript               [██████████████░░░░░░]  70%
-SQL (PostgreSQL/MySQL)   [█████████████░░░░░░░]  65%
-Inteligência Artificial  [███████████░░░░░░░░░]  55%
-Cloud Computing          [██████████░░░░░░░░░░]  50%
-```
+> *"Não preciso saber tudo. Preciso estar disposto a aprender."*
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:203a43,100:0f2027&height=110&section=footer" width="100%"/>
 
-## `> cat filosofia.txt`
-
-```java
-while (vivo) {
-    aprender();
-    codar();
-    errar();
-    debugar();
-    evoluir();
-}
-// "Não preciso saber tudo. Preciso estar disposto a aprender."
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:00ffa3,100:0d1117&height=120&section=footer" width="100%"/>
+</div>

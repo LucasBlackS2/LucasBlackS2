@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="70" viewBox="0 0 900 70">
+  <style>.m{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace}.b{animation:k 1s steps(1) infinite}@keyframes k{50%{opacity:0}}</style>
+  <path d="M0 10 H900" stroke="#16455c" stroke-width="1.5"/>
+  <text x="450" y="48" text-anchor="middle" class="m" font-size="18" fill="#5f7d93"><tspan fill="#00f0c0">❯</tspan> exit 0 <tspan fill="#16455c">·</tspan> "Não preciso saber tudo. Preciso estar disposto a aprender." <tspan fill="#00f0c0" class="b">█</tspan></text>
+</svg>

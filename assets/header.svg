@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#0b2a3d"/>
+      <stop offset="60%" stop-color="#060d17"/>
+      <stop offset="100%" stop-color="#03060b"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#0e2f42" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".35" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".15"/>
+    </linearGradient>
+    <mask id="gridMask"><rect width="1200" height="440" fill="url(#fade)"/></mask>
+    <filter id="neon" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00f0c0"/>
+      <stop offset="1" stop-color="#00b4ff"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00e0ff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#00e0ff" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#00e0ff" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace; }
+      .trace { fill:none; stroke:#0f3a4f; stroke-width:2; }
+      .pulse { fill:none; stroke:#00f0c0; stroke-width:2.5; stroke-linecap:round;
+               stroke-dasharray:24 600; filter:url(#neon); animation:run 4s linear infinite; }
+      .p2 { stroke:#00b4ff; animation-duration:5.5s; animation-delay:-2s; }
+      .p3 { animation-duration:6.5s; animation-delay:-4s; }
+      .p4 { stroke:#00b4ff; animation-duration:4.8s; animation-delay:-1s; }
+      @keyframes run { from { stroke-dashoffset:624; } to { stroke-dashoffset:0; } }
+      .node { fill:#03060b; stroke:#00f0c0; stroke-width:2; }
+      .blink { animation:blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity:0; } }
+      .ln { opacity:0; animation:show .01s forwards; }
+      @keyframes show { to { opacity:1; } }
+      .type { animation:typing 1s steps(30) forwards; }
+      @keyframes typing { from { width:0; } }
+      .g1 { animation:g1 3.2s infinite; }
+      .g2 { animation:g2 3.2s infinite; }
+      @keyframes g1 { 0%,86%,100% { transform:translate(0,0); opacity:0; }
+                      88% { transform:translate(-5px,2px); opacity:.85; }
+                      91% { transform:translate(4px,-2px); opacity:.85; }
+                      94% { transform:translate(-2px,0); opacity:.6; } }
+      @keyframes g2 { 0%,86%,100% { transform:translate(0,0); opacity:0; }
+                      88% { transform:translate(5px,-2px); opacity:.85; }
+                      91% { transform:translate(-4px,2px); opacity:.85; }
+                      94% { transform:translate(2px,0); opacity:.6; } }
+      .spin { transform-origin:985px 220px; animation:spin 18s linear infinite; }
+      .spinR { transform-origin:985px 220px; animation:spin 12s linear infinite reverse; }
+      @keyframes spin { to { transform:rotate(360deg); } }
+      .scanline { animation:scan 6s linear infinite; }
+      @keyframes scan { from { transform:translateY(-120px); } to { transform:translateY(460px); } }
+      .float { animation:float 6s ease-in-out infinite; }
+      @keyframes float { 50% { transform:translateY(-6px); } }
+    </style>
+  </defs>
+
+  <!-- fundo -->
+  <rect width="1200" height="440" fill="url(#glow)"/>
+  <rect width="1200" height="440" fill="url(#grid)" mask="url(#gridMask)"/>
+
+  <!-- circuitos -->
+  <g>
+    <path class="trace" d="M0 22 H140 L165 38 H300"/>
+    <path class="pulse" d="M0 22 H140 L165 38 H300"/>
+    <path class="trace" d="M0 420 H120 L145 404 H280"/>
+    <path class="pulse p2" d="M0 420 H120 L145 404 H280"/>
+    <path class="trace" d="M1200 22 H1080 L1055 38 H920"/>
+    <path class="pulse p3" d="M1200 22 H1080 L1055 38 H920"/>
+    <path class="trace" d="M1200 420 H1100 L1075 404 H940"/>
+    <path class="pulse p4" d="M1200 420 H1100 L1075 404 H940"/>
+    <circle class="node" cx="300" cy="38" r="4"/>
+    <circle class="node" cx="280" cy="404" r="4"/>
+    <circle class="node" cx="920" cy="38" r="4"/>
+    <circle class="node" cx="940" cy="404" r="4"/>
+  </g>
+
+  <!-- janela de terminal -->
+  <g class="float">
+    <rect x="70" y="60" width="760" height="320" rx="14" fill="#00f0c0" opacity=".10" filter="url(#softGlow)"/>
+    <rect x="70" y="60" width="760" height="320" rx="14" fill="#07111c" stroke="#16455c" stroke-width="1.5"/>
+    <path d="M70 74 a14 14 0 0 1 14 -14 H816 a14 14 0 0 1 14 14 V96 H70 Z" fill="#0b1a28"/>
+    <circle cx="96" cy="78" r="6" fill="#ff5f57"/>
+    <circle cx="116" cy="78" r="6" fill="#febc2e"/>
+    <circle cx="136" cy="78" r="6" fill="#28c840"/>
+    <text x="450" y="83" text-anchor="middle" class="mono" font-size="14" fill="#5f7d93">lucas@dev: ~/portfolio — zsh</text>
+
+    <g class="mono">
+      <!-- linha 1 -->
+      <g class="ln" style="animation-delay:.3s">
+        <text x="100" y="135" font-size="20" fill="#00f0c0">❯</text>
+        <text x="126" y="135" font-size="20" fill="#e6edf3">whoami</text>
+      </g>
+
+      <!-- nome com glitch -->
+      <g class="ln" style="animation-delay:1.1s">
+        <text x="100" y="200" font-size="58" font-weight="800" fill="#ff2e88" class="g1" letter-spacing="3">JOSÉ LUCAS</text>
+        <text x="100" y="200" font-size="58" font-weight="800" fill="#00e0ff" class="g2" letter-spacing="3">JOSÉ LUCAS</text>
+        <text x="100" y="200" font-size="58" font-weight="800" fill="url(#nameGrad)" letter-spacing="3" filter="url(#neon)">JOSÉ LUCAS</text>
+      </g>
+
+      <!-- cargo -->
+      <g class="ln" style="animation-delay:1.7s">
+        <text x="102" y="236" font-size="20" fill="#8aa4b8">// Full Stack Developer · Caruaru-PE</text>
+      </g>
+
+      <!-- stack -->
+      <g class="ln" style="animation-delay:2.5s">
+        <text x="100" y="286" font-size="20" fill="#00f0c0">❯</text>
+        <text x="126" y="286" font-size="20" fill="#e6edf3">stack <tspan fill="#5f7d93">--main</tspan></text>
+      </g>
+      <g class="ln" style="animation-delay:3.2s">
+        <text x="102" y="318" font-size="19" fill="#c9d6e2">
+          <tspan fill="#f89820">Java</tspan> · <tspan fill="#6db33f">Spring Boot</tspan> · <tspan fill="#61dafb">React</tspan> · <tspan fill="#3178c6">TypeScript</tspan> · <tspan fill="#5b9bd5">PostgreSQL</tspan>
+        </text>
+      </g>
+
+      <!-- status + cursor -->
+      <g class="ln" style="animation-delay:4s">
+        <text x="100" y="356" font-size="20" fill="#00f0c0">❯</text>
+        <circle cx="134" cy="349" r="5" fill="#28c840" filter="url(#neon)">
+          <animate attributeName="opacity" values="1;.3;1" dur="1.6s" repeatCount="indefinite"/>
+        </circle>
+        <text x="148" y="356" font-size="20" fill="#e6edf3">online · construindo o próximo projeto <tspan fill="#00f0c0" class="blink">█</tspan></text>
+      </g>
+    </g>
+  </g>
+
+  <!-- núcleo orbital -->
+  <g>
+    <circle cx="985" cy="220" r="120" fill="#00b4ff" opacity=".06" filter="url(#softGlow)"/>
+    <circle cx="985" cy="220" r="118" fill="none" stroke="#0f3a4f" stroke-width="1.5"/>
+    <g class="spin">
+      <circle cx="985" cy="220" r="118" fill="none" stroke="#00f0c0" stroke-width="2.5" stroke-dasharray="60 680" stroke-linecap="round" filter="url(#neon)"/>
+      <circle cx="1103" cy="220" r="5" fill="#00f0c0" filter="url(#neon)"/>
+    </g>
+    <g class="spinR">
+      <circle cx="985" cy="220" r="92" fill="none" stroke="#00b4ff" stroke-width="2" stroke-dasharray="4 10" opacity=".8"/>
+      <circle cx="985" cy="128" r="4" fill="#00b4ff" filter="url(#neon)"/>
+    </g>
+    <circle cx="985" cy="220" r="66" fill="#07111c" stroke="#16455c" stroke-width="1.5"/>
+    <polygon points="985,170 1028,195 1028,245 985,270 942,245 942,195" fill="none" stroke="#00f0c0" stroke-width="2" filter="url(#neon)">
+      <animate attributeName="stroke-opacity" values="1;.4;1" dur="3s" repeatCount="indefinite"/>
+    </polygon>
+    <text x="985" y="234" text-anchor="middle" class="mono" font-size="38" font-weight="800" fill="url(#nameGrad)">JL</text>
+    <text x="985" y="372" text-anchor="middle" class="mono" font-size="13" fill="#5f7d93" letter-spacing="4">SYSTEM ONLINE</text>
+  </g>
+
+  <!-- scanline -->
+  <rect class="scanline" x="0" y="0" width="1200" height="120" fill="url(#scan)"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="170" viewBox="0 0 440 170">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#00f0c0"/><stop offset="1" stop-color="#00b4ff"/></linearGradient>
+    <filter id="n" filterUnits="userSpaceOnUse" x="0" y="0" width="440" height="170"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>.m{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace}
+      .p{stroke-dasharray:60 1200;animation:r 6s linear infinite}@keyframes r{from{stroke-dashoffset:1260}to{stroke-dashoffset:0}}</style>
+  </defs>
+  <rect x="6" y="6" width="428" height="158" rx="12" fill="#07111c" stroke="#16455c" stroke-width="1.5"/>
+  <rect x="6" y="6" width="428" height="158" rx="12" fill="none" stroke="url(#g)" stroke-width="2" class="p" filter="url(#n)"/>
+  <text x="26" y="44" class="m" font-size="13" fill="#5f7d93">~/projetos/<tspan fill="#00f0c0">sitara</tspan></text>
+  <text x="26" y="76" class="m" font-size="23" font-weight="800" fill="url(#g)">Sitara</text>
+  <text x="26" y="102" class="m" font-size="13" fill="#c9d6e2">Tecnologia e interação com</text>
+  <text x="26" y="120" class="m" font-size="13" fill="#c9d6e2">inteligência artificial.</text>
+  <rect x="26" y="134" width="62" height="20" rx="10" fill="#61dafb" fill-opacity=".12" stroke="#61dafb" stroke-opacity=".6"/><circle cx="36" cy="144" r="3" fill="#61dafb"/><text x="43" y="148" class="m" font-size="11" fill="#61dafb">React</text>
+  <rect x="96" y="134" width="102" height="20" rx="10" fill="#3178c6" fill-opacity=".12" stroke="#3178c6" stroke-opacity=".6"/><circle cx="106" cy="144" r="3" fill="#3178c6"/><text x="113" y="148" class="m" font-size="11" fill="#3178c6">TypeScript</text>
+  <text x="410" y="44" text-anchor="end" class="m" font-size="16" fill="#00f0c0">↗</text>
+</svg>

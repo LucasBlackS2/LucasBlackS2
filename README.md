@@ -1,35 +1,26 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00c6ff&height=210&section=header&text=Jos%C3%A9%20Lucas&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full%20Stack%20Developer&descSize=20&descAlignY=60" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:0b4f6c,100:00c6ff&height=230&section=header&text=Jos%C3%A9%20Lucas&fontSize=62&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Full%20Stack%20Developer%20%E2%80%A2%20Java%20%E2%80%A2%20Spring%20Boot%20%E2%80%A2%20React&descSize=18&descAlignY=58" width="100%"/>
 
-<!-- Animação de programação: terminal compilando o portfólio -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2000&pause=700&color=00E0B8&center=true&vCenter=false&multiline=true&repeat=true&width=560&height=130&lines=%24+npm+run+build+--portfolio;%E2%96%B8+compilando+Java+%E2%80%A2+Spring+Boot+%E2%80%A2+React...;%E2%96%B8+conectando+PostgreSQL...+ok;%E2%9C%93+deploy+conclu%C3%ADdo+%E2%80%94+bem-vindo+ao+meu+GitHub!" alt="Animação de terminal"/>
+<!-- Animação de programação: terminal digitando comandos -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=00E0B8&center=true&vCenter=true&width=720&height=45&lines=%24+npm+run+build+--portfolio;%E2%96%B8+compilando+Java+%2B+Spring+Boot...;%E2%96%B8+renderizando+React+%2B+TypeScript...;%E2%96%B8+conectando+PostgreSQL...+ok;%E2%9C%93+deploy+conclu%C3%ADdo+%E2%80%94+bem-vindo!" alt="Animação de terminal"/>
 
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-</p>
+<br/>
 
-<a href="https://github.com/LucasBlackS2?tab=repositories"><img src="https://img.shields.io/badge/Ver_repositórios-0d1117?style=for-the-badge&logo=github&logoColor=white"/></a>
-<img src="https://komarev.com/ghpvc/?username=LucasBlackS2&style=for-the-badge&color=00c6ff&label=VISITAS"/>
+<img src="https://img.shields.io/badge/📍_Caruaru_--_PE-0d1117?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/🎓_ADS_--_UNINASSAU-0d1117?style=for-the-badge"/>
+<a href="https://github.com/LucasBlackS2?tab=repositories"><img src="https://img.shields.io/badge/Repositórios-00c6ff?style=for-the-badge&logo=github&logoColor=white"/></a>
+<img src="https://komarev.com/ghpvc/?username=LucasBlackS2&style=for-the-badge&color=00e0b8&label=VISITAS"/>
 
 </div>
 
-<br/>
-
 ## 👋 Sobre mim
 
-Sou **José Lucas**, desenvolvedor full stack em formação, de **Caruaru – PE**. Curso **Análise e Desenvolvimento de Sistemas na UNINASSAU** e gosto de transformar ideias em aplicações completas — da API ao app no celular.
+Desenvolvedor **full stack** em formação que gosta de criar aplicações completas, **da API ao app no celular**.
 
-- 🔧 Construo **APIs REST** com Java e Spring Boot, e interfaces com React e React Native
-- 🤖 Hoje estou explorando **Inteligência Artificial**, agentes com IA e 3D na web
+- 🔧 Back-end com **Java e Spring Boot** · front-end com **React e React Native**
+- 🤖 Explorando **Inteligência Artificial**, agentes com IA e 3D na web
 - 🧱 Interesse em **arquitetura de software** e microsserviços
-- 🚀 Sempre com algum projeto novo em andamento
-
-<br/>
 
 ## 🛠️ Tecnologias
 
@@ -38,8 +29,6 @@ Sou **José Lucas**, desenvolvedor full stack em formação, de **Caruaru – PE
 <img src="https://skillicons.dev/icons?i=java,spring,maven,python,react,nextjs,ts,js,html,css,tailwind,postgres,mysql,docker,git,github,postman,vscode,idea&perline=10&theme=dark" alt="Tecnologias"/>
 
 </div>
-
-<br/>
 
 ## 📂 Projetos em destaque
 
@@ -100,8 +89,6 @@ Plataforma web sobre animes feita com Next.js.
 </tr>
 </table>
 
-<br/>
-
 ## 📊 Atividade no GitHub
 
 <div align="center">
@@ -111,8 +98,6 @@ Plataforma web sobre animes feita com Next.js.
 <img src="https://streak-stats.demolab.com?user=LucasBlackS2&hide_border=true&background=0D1117&ring=00E0B8&fire=00C6FF&currStreakNum=FFFFFF&currStreakLabel=00E0B8&sideNums=FFFFFF&sideLabels=00C6FF&dates=8B949E&stroke=30363D&locale=pt_BR" alt="Sequência de commits"/>
 
 </div>
-
-<br/>
 
 ## 👾 Pac-Man comendo meus commits
 
